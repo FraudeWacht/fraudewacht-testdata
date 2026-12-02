@@ -1,11 +1,16 @@
 {
-    "schemaVersion":  1,
-    "datasetVersion":  1,
-    "records":  [
-                    {
-                        "email":  "helpdesk@elpradodepaez.com",
-                        "source":  "Gemeld op basis van een ontvangen e-mail",
-                        "addedAt":  "2026-11-30"
-                    }
-                ]
+    "schemaVersion": 1,
+    "datasetVersion": 2,
+    "records": [
+        {
+            "email": "helpdesk@elpradodepaez.com",
+            "source": "Gemeld op basis van een ontvangen e-mail",
+            "addedAt": "2026-11-30"
+        },
+        {
+            "email": "mail@e-invoice-orange.be",
+            "source": "Verdachte Orange-factuurmail; nog niet bevestigd door Orange",
+            "addedAt": "2026-12-02"
+        }
+    ]
 }
