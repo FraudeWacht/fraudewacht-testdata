@@ -1,16 +1,1281 @@
 {
-    "schemaVersion": 1,
-    "datasetVersion": 2,
-    "records": [
-        {
-            "email": "helpdesk@elpradodepaez.com",
-            "source": "Gemeld op basis van een ontvangen e-mail",
-            "addedAt": "2026-11-30"
-        },
-        {
-            "email": "mail@e-invoice-orange.be",
-            "source": "Verdachte Orange-factuurmail; nog niet bevestigd door Orange",
-            "addedAt": "2026-12-02"
-        }
-    ]
+    "schemaVersion":  1,
+    "datasetVersion":  3,
+    "records":  [
+                    {
+                        "email":  "helpdesk@elpradodepaez.com",
+                        "source":  "Gemeld op basis van een ontvangen e-mail",
+                        "addedAt":  "2026-11-30"
+                    },
+                    {
+                        "email":  "mail@e-invoice-orange.be",
+                        "source":  "Verdachte Orange-factuurmail; nog niet bevestigd door Orange",
+                        "addedAt":  "2026-12-02"
+                    },
+                    {
+                        "email":  "a.hendi@gerechtelijkeprocedures.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "administratie@a-gerant.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "afgincasso@gmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "agerantbelgie@hotmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "alanvandodewaard@nkgb-cnhb.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "atradius.collections.101@gmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "backoffice@invorderingsbedrijf.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "belgie@geertsen-dewit.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "belgie@gerechtsdeurwaarders.email",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "belgie@nationaleinvorderingsdienst.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "bernard.buyse@skynet.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "bierens.incasso.office@victorderidder.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "bombaymartensbetaalbewijzen@hotmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "brackevabetalingen@hotmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "bruno.escavi@expert-de-justice.org",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "charlehuissier@justice.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "clientservices@cleaningpartner.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "colexbetalingen@hotmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "connexion@magazineluiza.com.br",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "contact@trivionincasso.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "cymlam.mi@gmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "d.vanviegen@gerechtelijke-procedures.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "daniel.kruger@ufpr.br",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "debiteur@gerbens-incasso.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "debiteuren@bureau-tmi.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "deurwaarders@vandongenenhermans.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "e@id.inmsg.net",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "elohimacolia@gmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "etude.huissiermore.be@gmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "etudej.paques@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "fixdebt.services@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "fixdebt.services11@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "fixdebt.services12@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "fixdebt.services13@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "fixdebt.services14@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "fixdebt.services17@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "fixdebt.services18@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "fixdebt.services21@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "fixdebt.services23@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "fixdebt.services24@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "fixdebt.services3@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "fixdebt.services31@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "flanderijnbetaalbewijzen@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "flanderijnincassobetalingen@hotmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "francois.dessaint@rewalhuissiers.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "frankspruytbetalingen@hotmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "g.bosman@gerechtelijkeprocedures.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "g.rodrigo@kamervangerechtsbodes.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtdeurwaarders@shawndossetenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarder@mertensensmits.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders.be@uwmeldingen.email",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@akcaenforcement.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@akkoccbv.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@aksenbeyd.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@aleksanderincasso.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@alfhabv.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@anthonyenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@asenoenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@cleaningenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@denizenpartners.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@deurmusenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@dijkstraenrademakers.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@dnrincasso.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@doganenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@dondersenco.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@doornbosendompsma.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@edwardrhoda.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@elfyorganci.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@elystriaincasso.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@emenkabaci.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@emilenaleksander.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@engensarikaya.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@filchevenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@filchevincasso.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@geertsmaensenel.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@gijsbersensenel.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@goudsmitenjacobs.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@groenkoc.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@gurbuzincasso.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@jacobsenbruijns.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@jacobsenhofman.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@jacobsentunc.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@jansensenguzel.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@jonkheerenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@jordanendreesmann.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@laurensendijkstra.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@lbincasso.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@lbincasso.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@leijtenenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@maartensenguzel.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@moertideviensmitse.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@molmansenguezel.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@musthavesenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@oguzenjansen.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@orhduzgun.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@raadsmaenkoc.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@rafienpartners.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@reckersenkoc.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@remmersenkoc.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@riemersmaenkoc.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@romboutsenkoc.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@saglamenjacobs.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@saglamenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@sandersenanthony.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@senlikenco.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@senlikenfinance.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@sloqenlootsma.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@sloqenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@smederensenlik.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@snijdersensmit.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@solisenfortune.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@soylufinance.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@staalkoc.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@steerkoc.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@sterkoc.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@stokmanensnijders.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@taupmanebv.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@vanleeuwenenco.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@vanloonenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders@wijngaardenjansen.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarderspiletteler@gmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerechtsdeurwaarders-urgentie@advalvas.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "gerlexcobetaalbewijzen@hotmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "ggn-administratie@office-collect.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "ggn-betalingen@gdc-office.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "ggnincasso20@hotmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "ggnincasso21@hotmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "grechtsdeurwaarders@raadsmaenkoc.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "h.eerdekens@straetus.email",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "het-keu@skynet.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "hugo.vandenbussche@gerechtsdeurwaarders.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "huh74469@biglobe.ne.jp",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "huissierdejustice@deurmusenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "huissierdejustice@geertsmaensenel.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "huissierdejustice@jansensenguzel.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "huissierdejustice@sloqcollect.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "huissierdejustice@wijngaardenjansen.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "inbeslagname@kvga.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "inbeslagname@nationaleinvorderingsdienst.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@becker-incasso.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@damenbemiddeling.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@directcollectbv.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@fastpaycollect.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@garantfinancebv.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@gerechtsdeurwaarders-belgie.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@interfinancecollect.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@internationaalcollect.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@jacobsenpartnersbv.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@kodcollect.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@larende.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@ptmfinance.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@utens-gdw.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@valorabemiddeling.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@vandermeerenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso@vandermeulenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso-baarle@gmx.net",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso-backoffice@victorderidder.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incasso-be@berkowitz-legal.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "incassozakenvlaanderen-be@lacho-marketing.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info.huissier.sinatra@gmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@alfha.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@alfhabv.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@asenoenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@beers-partners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@berghmansincasso.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@bombaymartens.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@cidb.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@claiimant.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@cleaningenpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@cleaningpartners.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@colex.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@defincasso.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@degraefincasso.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@detafinincasso.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@domanieckieric.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@eieb.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@elfyorganci.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@emenkabakcicollect.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@emilenaleksander.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@engensarikaya.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@ericincasso.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@europeincasso.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@filchevincasso.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@fod-financien.email",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@frankspruyt.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@ganesch.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@gdw.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@gdweu.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@gdwincasso.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@gerlaxco.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@gerlexco.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@grenzeloosincasso.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@hlincasso.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@i1.proincasso.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@i2.hlincasso.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@impex-collect.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@incasso-backoffice-2.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@incassoeurope.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@incasso-preiss.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@invorderingeurope.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@invorderinggdw.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@laurensendijkstra.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@lexuram.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@m.alfa-collect.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@m.incasso-service.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@m1.eieb",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@m1.mindshift-incasso.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@m1.rechtsmandataris.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@m1.unitgbe.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@m3.claiimant.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@m3.impex-collect.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@m4.gdwbenelux.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@m5.rechtsmandataris.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@mail.gdwcollect.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@mindshift-incasso.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@notify.invorderinggdw.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@omeruscb-invordering.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@oyuncurehberim.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@proincasso.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@realtransfer.ie",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@rechtsmandataris.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@sae-backoffice.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@schmidtincasso.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@taupmanebv.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@unitgbe.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@valbrachtenveselovs.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@vanreijngdw.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@wilde-incasso.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "info@wilde-incasso.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "intrum.incasso.office@victorderidder.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "intrum@gdc-office.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "invordering@stokincasso.nl",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "j.lingwood@straetus.email",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "j.mertens@lkvgp-belgie.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "leroy.gerechtsdeurwaarders3@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "leroysrlroger@gmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "maitre.bernardleroy@gmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "mdm@modero.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "meldingen.be@betaalachterstanden.info",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "meutsvermeulen@noreply.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "myminfin-space@noreply.fr",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "newsletters@empower-up.pt",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "nfo@vanreijngdw.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "nkvgbelgie@outlook.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "notify@realtransfer.ie",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "p.mertens@nationaleinvorderingsdienst.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "rechtsmaatregelen@dienstfinancieeltoezicht.org",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "richard.boon@incasso-backoffice-22.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "smeetsvermeulenbetalingen@hotmail.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "smeutsvermeulen@noreply.be",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "thecollectionunit@collectionpeopl.onmicrosoft.com",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "thomas@tmbenelux.org",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    },
+                    {
+                        "email":  "vlaanderen.be@mye-box.eu",
+                        "source":  "NKGB: https://www.gerechtsdeurwaarders.be/thema/internetfraude",
+                        "addedAt":  "2026-12-03"
+                    }
+                ]
 }
